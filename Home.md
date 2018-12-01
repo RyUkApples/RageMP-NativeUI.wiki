@@ -4,7 +4,7 @@ Table of contents
 =================
 
 <!--ts-->
-   * [Example](#example)
+   * [Example](Example)
    * [Table of contents](#table-of-contents)
    * [Installation](#installation)
    * [Usage](#usage)
