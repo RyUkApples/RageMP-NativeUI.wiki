@@ -8,16 +8,24 @@
 ```BindMenuToItem(NativeUI, UIMenuItem)```
 
 ```ReleaseMenuFromItem(UIMenuItem)```
+
 ```Open()```
+
 ```Close()```
 
 * **Events**
 ```IndexChange: (Index)```
+
 ```ListChange: (UIMenuListItem, Index)```
+
 ```CheckboxChange: (UIMenuCheckboxItem, Checked)```
+
 ```ItemSelect: (UIMenuItem, Index)```
+
 ```SliderChange: (UIMenuSliderItem, Index, Value)```
+
 ```MenuClose: ()```
+
 ```MenuChange: (Menu)```
 
 ***
