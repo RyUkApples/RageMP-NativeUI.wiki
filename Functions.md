@@ -96,9 +96,9 @@
 
 ```Index: number```
 
-```Functions```
+* **Functions**
 
-```IndexToItem: any```
+<s>```IndexToItem: any```</s>
 
 ***
 
