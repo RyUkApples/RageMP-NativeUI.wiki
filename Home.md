@@ -5,8 +5,8 @@ Table of contents
 
 <!--ts-->
    * [Example](Example)
-   * [Table of contents](#table-of-contents)
-   * [Installation](#installation)
-   * [Usage](#usage)
+   * [Result](Result)
+   * [Functions](Functions)
+   * [Enums](Enums)
 <!--te-->
 
