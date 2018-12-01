@@ -4,7 +4,9 @@
 
 * **Functions**
 ```AddItem(UIMenuItem)```
+
 ```BindMenuToItem(NativeUI, UIMenuItem)```
+
 ```ReleaseMenuFromItem(UIMenuItem)```
 ```Open()```
 ```Close()```
