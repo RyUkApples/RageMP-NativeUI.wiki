@@ -35,17 +35,27 @@
 ```new UIMenuItem(Caption, Description = "")```
 
 * **Functions**
+
 ```SetLeftBadge(BadgeStyle)```
+
 ```SetRightBadge(BadgeStyle)```
+
 ```SetRightLabel(Text)```
 
 * **Variables**
+
 ```Text: String```
+
 ```Description: String```
+
 ```Enabled: Boolean```
+
 ```BackColor: Color```
+
 ```HighlightedBackColor: Color```
+
 ```ForeColor: Color```
+
 ```HighlightedForeColor: Color```
 
 ***
@@ -55,44 +65,67 @@
 **Does not support ```SetRightBadge``` and ```SetRightLabel```**
 
 * **Variables**
-* ```Collection: ItemsCollection```
-* ```SelectedItem: string```
-* ```SelectedValue: string```
+
+```Collection: ItemsCollection```
+
+```SelectedItem: string```
+
+```SelectedValue: string```
 
 ***
 
-new UIMenuCheckboxItem(Caption, checked = false, Description = "") (Extends UIMenuItem)
+```new UIMenuCheckboxItem(Caption, checked = false, Description = "")``` (Extends ```UIMenuItem```)
+
 **Does not support ```SetRightBadge``` and ```SetRightLabel```**
 
 * **Variables**
-Checked: boolean
+
+```Checked: boolean```
+
 * **Events**
-`CheckedChanged: (Checked)`
+
+```CheckedChanged: (Checked)```
 
 ***
 
-new UIMenuSliderItem(Caption, Items, Startindex, Description = "", Divider = false) (Extends UIMenuItem)
-Does not support SetRightBadge and SetRightLabel
+```new UIMenuSliderItem(Caption, Items, Startindex, Description = "", Divider = false)``` (Extends ```UIMenuItem```)
 
-Variables
-Index: number
-Functions
-IndexToItem: any
-new Point(X, Y)
+**Does not support ```SetRightBadge``` and ```SetRightLabel```**
 
-Variables
-X: number
-Y: number
-new Size(Width, Height)
+* **Variables**
 
-Variables
-Width: number
-Height: number
-new Color(Red, Green, Blue, Alpha = 255)
+```Index: number```
 
-Variables
-R: number
-G: number
-B: number
-A: number
-new ItemsCollection(Array)
+```Functions```
+
+```IndexToItem: any```
+
+```new Point(X, Y)```
+
+***
+
+* **Variables**
+```X: number```
+
+```Y: number```
+
+```new Size(Width, Height)```
+
+* **Variables**
+```Width: number```
+
+```Height: number```
+
+```new Color(Red, Green, Blue, Alpha = 255)```
+
+* **Variables**
+
+```R: number```
+
+```G: number```
+
+```B: number```
+
+```A: number```
+
+```new ItemsCollection(Array)```
