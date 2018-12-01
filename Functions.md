@@ -100,18 +100,18 @@
 
 ```IndexToItem: any```
 
-```new Point(X, Y)```
-
 ***
+
+```new Point(X, Y)```
 
 * **Variables**
 ```X: number```
 
 ```Y: number```
 
-```new Size(Width, Height)```
-
 ***
+
+```new Size(Width, Height)```
 
 * **Variables**
 
@@ -119,9 +119,9 @@
 
 ```Height: number```
 
-```new Color(Red, Green, Blue, Alpha = 255)```
-
 ***
+
+```new Color(Red, Green, Blue, Alpha = 255)```
 
 * **Variables**
 
@@ -132,5 +132,7 @@
 ```B: number```
 
 ```A: number```
+
+***
 
 ```new ItemsCollection(Array)```
