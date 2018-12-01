@@ -1,46 +1,45 @@
 # Functions
 
-```
-new Menu(Title, Subtitle, Offset, spriteLibrary = "commonmenu", spriteName = "interaction_bgd")
-```
+```new Menu(Title, Subtitle, Offset, spriteLibrary = "commonmenu", spriteName = "interaction_bgd")```
 
 * **Functions**
-* ```AddItem(UIMenuItem)```
-* ```BindMenuToItem(NativeUI, UIMenuItem)```
-* ```ReleaseMenuFromItem(UIMenuItem)```
-* ```Open()```
-* ```Close()```
+```AddItem(UIMenuItem)```
+```BindMenuToItem(NativeUI, UIMenuItem)```
+```ReleaseMenuFromItem(UIMenuItem)```
+```Open()```
+```Close()```
 
 * **Events**
-* ```IndexChange: (Index)```
-* ```ListChange: (UIMenuListItem, Index)```
-* ```CheckboxChange: (UIMenuCheckboxItem, Checked)```
-* ```ItemSelect: (UIMenuItem, Index)```
-* ```SliderChange: (UIMenuSliderItem, Index, Value)```
-* ```MenuClose: ()```
-* ```MenuChange: (Menu)```
+```IndexChange: (Index)```
+```ListChange: (UIMenuListItem, Index)```
+```CheckboxChange: (UIMenuCheckboxItem, Checked)```
+```ItemSelect: (UIMenuItem, Index)```
+```SliderChange: (UIMenuSliderItem, Index, Value)```
+```MenuClose: ()```
+```MenuChange: (Menu)```
 
 ***
 
 ```new UIMenuItem(Caption, Description = "")```
 
 * **Functions**
-* ```SetLeftBadge(BadgeStyle)```
-* ```SetRightBadge(BadgeStyle)```
-* ```SetRightLabel(Text)```
+```SetLeftBadge(BadgeStyle)```
+```SetRightBadge(BadgeStyle)```
+```SetRightLabel(Text)```
 
 * **Variables**
-* ```Text: String```
-* ```Description: String```
-* ```Enabled: Boolean```
-* ```BackColor: Color```
-* ```HighlightedBackColor: Color```
-* ```ForeColor: Color```
-* ```HighlightedForeColor: Color```
+```Text: String```
+```Description: String```
+```Enabled: Boolean```
+```BackColor: Color```
+```HighlightedBackColor: Color```
+```ForeColor: Color```
+```HighlightedForeColor: Color```
 
 ***
 
 ```new UIMenuListItem(Caption, Description = "", collection = new ItemsCollection([]), startIndex = 0)``` (Extends ```UIMenuItem```)
+
 **Does not support ```SetRightBadge``` and ```SetRightLabel```**
 
 * **Variables**
