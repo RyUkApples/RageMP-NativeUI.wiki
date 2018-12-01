@@ -3,6 +3,7 @@
 ```new Menu(Title, Subtitle, Offset, spriteLibrary = "commonmenu", spriteName = "interaction_bgd")```
 
 * **Functions**
+
 ```AddItem(UIMenuItem)```
 
 ```BindMenuToItem(NativeUI, UIMenuItem)```
@@ -14,6 +15,7 @@
 ```Close()```
 
 * **Events**
+
 ```IndexChange: (Index)```
 
 ```ListChange: (UIMenuListItem, Index)```
