@@ -1,13 +1,12 @@
 Welcome to the RageMP-NativeUI wiki!
 
-= vRP
-ifdef::env-github[]
-:tip-caption: :bulb:
-:note-caption: :information_source:
-:important-caption: :heavy_exclamation_mark:
-:caution-caption: :fire:
-:warning-caption: :warning:
-endif::[]
-:toc: left
-:toclevels: 5
+Table of contents
+=================
+
+<!--ts-->
+   * [Example](#example)
+   * [Table of contents](#table-of-contents)
+   * [Installation](#installation)
+   * [Usage](#usage)
+<!--te-->
 
