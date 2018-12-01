@@ -84,7 +84,7 @@
 
 * **Events**
 
-```CheckedChanged: (Checked)```
+<s>```CheckedChanged: (Checked)```</s>
 
 ***
 
@@ -98,7 +98,7 @@
 
 * **Functions**
 
-<s>```IndexToItem: any```</s>
+```IndexToItem: any```
 
 ***
 
