@@ -111,12 +111,17 @@
 
 ```new Size(Width, Height)```
 
+***
+
 * **Variables**
+
 ```Width: number```
 
 ```Height: number```
 
 ```new Color(Red, Green, Blue, Alpha = 255)```
+
+***
 
 * **Variables**
 
